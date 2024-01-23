@@ -1,6 +1,7 @@
 ## Welcome To The Mofu wiki!
 ### Contents
 * `Overview`
-* `Commands`
+* `Features`
 * `Other Features`
+* `Commands`
 * `More...`
